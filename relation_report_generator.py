@@ -23,7 +23,7 @@ from docx.oxml import OxmlElement
 # 配置
 # ═══════════════════════════════════════════════
 
-TEMPLATE_PATH = '/root/.hermes/cache/documents/doc_ca1711536e63_关系语言健康度报告_空白模板_原版课程引导优化.docx'
+TEMPLATE_PATH = '/root/.hermes/skills/relation-language-report/templates/关系语言健康度报告_空白模板.docx'
 
 RISK_LEVELS = [
     (11, 19, '低风险', (80, 100), '整体较健康；压力情境下仍需留意惯性表达'),
